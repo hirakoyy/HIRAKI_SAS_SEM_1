@@ -3,48 +3,107 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Rhafif || ASAS Ganjil</title>
+    <title>Hiraki | ASAS Ganjil</title>
     <link rel="stylesheet" href="./src/output.css" />
   </head>
   <body>
-    <!-- <style>
-      * {
-        border: 1px solid;
-      }
-    </style> -->
-    <header class="bg-red-400 flex justify-between px-3 py-5 md:justify-around">
-      <p class="text-xl font-bold text-white">Burger</p>
+    <header
+      class="sticky top-0 bg-slate-700 flex justify-between px-3 py-5 md:justify-around gap-2"
+    >
+      <p class="text-xl font-bold text-white">SMKN 1 Rumpin</p>
       <nav class="flex text-white">
         <ul class="flex gap-4 items-center">
-          <li><a href="">Home</a></li>
-          <li><a href="">About</a></li>
-          <li><a href="">Contact</a></li>
+          <li><a href="#home" class="hover:font-bold">Home</a></li>
+          <li><a href="#kegiatan" class="hover:font-bold">Kegiatan</a></li>
+          <li><a href="#contact" class="hover:font-bold">Contact</a></li>
         </ul>
       </nav>
     </header>
-    <main class="max-w-300 m-auto">
+    <main>
       <section
-        class="flex flex-col-reverse md:flex-row justify-around items-center gap-10 px-3 py-5"
+        id="home"
+        class="flex flex-col justify-center items-center gap-5 px-3 py-5 min-h-[85vh] text-center bg-[url('https://i.ibb.co.com/5wBQx5w/IMG-20250226-102318.jpg')] bg-cover bg-center bg-no-repeat bg-black/50 bg-blend-darken"
       >
-        <div class="flex flex-col items-center md:items-start gap-4">
-          <h1 class="text-4xl font-bold text-red-500">burger</h1>
-          <h2 class="text-xl text-center md:text-start">
-          A burger is the most delicious food in town, and it’s a meal that can really fill you up.
-          </h2>
-          <button
-            class="bg-red-400 text-white px-4 py-2 rounded-xl font-bold hover:bg-red-300 cursor-pointer"
+        <h1 class="text-4xl md:text-7xl font-bold text-white">
+          Sekolah IT & Tahfizh
+        </h1>
+        <p class="text-lg md:text-xl text-gray-200 max-w-2xl">
+          Sekolah berbasis IT dan Tahfizh yang menggabungkan pembelajaran
+          teknologi, pendidikan Islam, dan hafalan Al-Qur'an.
+        </p>
+        <a
+          href="#kegiatan"
+          class="bg-slate-800 text-white px-5 py-2 rounded-xl hover:bg-slate-600"
+        >
+          Lihat Kegiatan
+        </a>
+      </section>
+      <section id="kegiatan" class="px-5 py-12 md:px-16">
+        <h2 class="text-3xl font-bold text-slate-800">Dokumentasi Kegiatan</h2>
+        <p class="text-gray-500 mt-2 mb-8">
+          Beberapa kegiatan yang ada di sekolah.
+        </p>
+        <div class="flex flex-col md:flex-row gap-5">
+          <div
+            class="bg-slate-100 rounded-xl overflow-hidden flex-1 transition duration-300 ease-in-out hover:-translate-y-1"
           >
-            Order Now
-          </button>
-        </div>
-        <div class="flex flex-1">
-          <img
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHmXi18ws8vNJxwV-PyIDrqsZ3shJczekQHjMWnWVRIw&s=10"
-            alt="Pizza Hero"
-          />
+            <img
+              src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SC2Z_J5H2XafY0wWPSas2z4NtuV99F8TPUdENUYi2E_KM9nxW6Q8NXwWOFp-Ie6-FBhIJO0Uk906tNHepc1PrDxUCxh0JUXJga6Ec7B0Cb5FiDzssHpuL-VGK3c5n-d7K0dEGg=s680-w680-h510-rw"
+              alt="Tahfizh"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-4">
+              <h3 class="text-xl font-bold">Halaqah Tahfizh</h3>
+              <p class="text-gray-600 mt-2">
+                Kegiatan menghafal Al-Qur'an dan menjaga hafalan setiap hari.
+              </p>
+            </div>
+          </div>
+          <div
+            class="bg-slate-100 rounded-xl overflow-hidden flex-1 transition duration-300 ease-in-out hover:-translate-y-1"
+          >
+            <img
+              src="https://i.ibb.co.com/tMZgrYLQ/IMG-20250226-102459.jpg"
+              alt="Pembelajaran IT"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-4">
+              <h3 class="text-xl font-bold">Kurikulum IT</h3>
+              <p class="text-gray-600 mt-2">
+                Belajar komputer dan teknologi melalui teori maupun praktik.
+              </p>
+            </div>
+          </div>
+          <div
+            class="bg-slate-100 rounded-xl overflow-hidden flex-1 transition duration-300 ease-in-out hover:-translate-y-1"
+          >
+            <img
+              src="https://i.ibb.co.com/20cwGPHK/IMG-2040.jpg"
+              alt="Kegiatan siswa"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-4">
+              <h3 class="text-xl font-bold">Ekstrakulikuler</h3>
+              <p class="text-gray-600 mt-2">
+                Kegiatan untuk menyalurkan minat dan bakat dan berbagai
+                keterampilan
+              </p>
+            </div>
+          </div>
         </div>
       </section>
+      <section
+        id="contact"
+        class="bg-slate-700 text-white text-center px-5 py-12"
+      >
+        <h2 class="text-3xl font-bold">Tertarik Bergabung?</h2>
+        <p class="mt-3 text-slate-300">
+          Mari belajar dan berkembang bersama kami!
+        </p>
+      </section>
     </main>
-    <footer></footer>
+    <footer class="bg-slate-900 text-white text-center py-5">
+      <p>&copy; 2026 SMKN 1 Rumpin</p>
+    </footer>
   </body>
 </html>
